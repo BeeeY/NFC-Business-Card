@@ -1,5 +1,5 @@
 # NFC-Business-Card
-This is my nfc card! The plan is to program to link to my personal website. I didn't put much on the actual card since all info can be found on the website. Just a bee since I'm a Beey :3 This was a pretty fun project! It should only cost $2 + shipping to get it made so I might just buy this with my own money.
+This is my nfc card! The plan is to link it to my personal website. I didn't put much on the actual card since all info can be found on the website. Just a bee since I'm a Beey :3 This was a pretty fun project! It should only cost $2 + shipping to get it made so I might just buy this with my own money.
 
 <img width="508" height="406" alt="Screenshot 2026-12-17 214711" src="https://github.com/user-attachments/assets/9fb51f84-dda5-4ab4-a5eb-8748e1713625" />
 
